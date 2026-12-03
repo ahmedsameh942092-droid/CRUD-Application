@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed CRUD System</title>
+    <link rel="stylesheet" href="Ahmed.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-layer-group"></i> CRUD Application</h1>
+            <p>Manage your products efficiently</p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-group">
+                <input type="text" id="productName" placeholder="Product Name">
+                <input type="text" id="productType" placeholder="Product Type">
+            </div>
+            <div class="input-group">
+                <input type="text" id="productDesc" placeholder="Product Description">
+                <input type="number" id="productPrice" placeholder="Product Price">
+            </div>
+            <button id="addBtn" onclick="submitProduct()">
+                <i class="fas fa-plus-circle"></i> Add Product
+            </button>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Type</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="Ahmed.js"></script>
+</body>
+</html>
